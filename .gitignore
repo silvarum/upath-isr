@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+UPath/datasets/
+UPath/utils/
+UPath/checkpoints/
+UPath/runs/
+UPath/wandb/
+UPath/results/
+UPath/weights/beta*
+ros_experiment/ros_ws/build/
+ros_experiment/ros_ws/install/
+ros_experiment/ros_ws/log/
+ros_experiment/artifacts/*
+!ros_experiment/artifacts/golden/

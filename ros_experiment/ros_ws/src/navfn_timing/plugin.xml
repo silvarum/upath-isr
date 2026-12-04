@@ -1,0 +1,5 @@
+<library path="navfn_timing">
+  <class name="navfn_timing::TimedNavfnPlanner" type="navfn_timing::TimedNavfnPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>Times the installed NavfnPlanner::createPlan, preserving its result and exceptions.</description>
+  </class>
+</library>

@@ -1,0 +1,22 @@
+model_name: 'beta_fig_128'
+dataset: datasets/128/beta_figures
+batch_size: 512
+max_epochs: 50
+learning_rate: 0.008
+weight_decay: 0.0
+limit_train_batches: null
+limit_val_batches: null
+proj_name: UPath_runs_128
+accelerator: cuda
+devices: [0]
+checkpoints_dir: checkpoints
+weights_dir: weights
+continue_learning: False
+# continue_learning: True
+checkpoint: ""
+flag: True
+img_size: 128
+skip: True
+# skip: False
+downsample_steps: 4
+report_to: 'csv'

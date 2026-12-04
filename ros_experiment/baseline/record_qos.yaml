@@ -1,0 +1,45 @@
+/map:
+  history: keep_last
+  depth: 100
+  durability: transient_local
+  reliability: reliable
+/tf_static:
+  history: keep_last
+  depth: 100
+  durability: transient_local
+  reliability: reliable
+/robot_description:
+  history: keep_last
+  depth: 100
+  durability: transient_local
+  reliability: reliable
+/global_path:
+  history: keep_last
+  depth: 100
+  durability: transient_local
+  reliability: reliable
+/baseline/test_goal:
+  history: keep_last
+  depth: 100
+  durability: transient_local
+  reliability: reliable
+/clock:
+  history: keep_last
+  depth: 2000
+  durability: volatile
+  reliability: best_effort
+/tf:
+  history: keep_last
+  depth: 1000
+  durability: volatile
+  reliability: reliable
+/scan:
+  history: keep_last
+  depth: 100
+  durability: volatile
+  reliability: best_effort
+/odom:
+  history: keep_last
+  depth: 200
+  durability: volatile
+  reliability: best_effort

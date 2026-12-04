@@ -1,0 +1,38 @@
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 1.0
+    planner_plugins: [UPath]
+    UPath:
+      plugin: upath_nav2_planner::UPathPlanner
+      model_path: ""
+      device: cpu
+      heuristic_mode: upath
+      use_cuda_graph: true
+      input_size: 64
+      allow_unknown: false
+      max_heuristic_multiplier: 4.0
+      inference_timeout: 2.0
+      model_load_timeout: 60.0
+      planning_timeout: 60.0
+      enable_fallback: true
+      stage_timing: true
+      publish_diagnostics: true
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      global_frame: map
+      robot_base_frame: base_link
+      update_frequency: 10.0
+      publish_frequency: 1.0
+      resolution: 0.1
+      robot_radius: 0.05
+      track_unknown_space: true
+      plugins: [static_layer, inflation_layer]
+      static_layer:
+        plugin: nav2_costmap_2d::StaticLayer
+        map_subscribe_transient_local: true
+        subscribe_to_updates: true
+      inflation_layer:
+        plugin: nav2_costmap_2d::InflationLayer
+        inflation_radius: 0.11
+        cost_scaling_factor: 10.0

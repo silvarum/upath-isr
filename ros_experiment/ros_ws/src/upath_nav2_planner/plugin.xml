@@ -1,0 +1,5 @@
+<library path="upath_planner">
+  <class name="upath_nav2_planner::UPathPlanner" type="upath_nav2_planner::UPathPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>UPath inference and full-resolution A* via supervised Python worker.</description>
+  </class>
+</library>

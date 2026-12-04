@@ -1,0 +1,47 @@
+{
+  "index_convention": "zero-based",
+  "category_identification": "Visual audit of the downloaded map blocks; archive has no labels",
+  "criteria": "Original endpoints, robot-clearance path, substantial obstacle detour; no planner outcomes used",
+  "tasks": {
+    "upf_city": {
+      "dataset": "UPF 64x64 test",
+      "category": "city",
+      "index": 10615,
+      "sample_file": "upf_city.npz",
+      "start_rc": [
+        45,
+        52
+      ],
+      "goal_rc": [
+        24,
+        28
+      ],
+      "occupied_sha256": "8e2afdefcc975ed4311d14c8558e61347fea03a3f5c3f6cc6823e25706d5d4e8",
+      "cell_size_m": 0.25,
+      "seed": 6105,
+      "reference_clearance_path_m": 17.11396103067892,
+      "reference_detour_ratio": 2.1465947043017755,
+      "conservative_reference_clearance_m": 0.32322330470336313
+    },
+    "upf_indoor": {
+      "dataset": "UPF 64x64 test",
+      "category": "indoor",
+      "index": 12735,
+      "sample_file": "upf_indoor.npz",
+      "start_rc": [
+        39,
+        16
+      ],
+      "goal_rc": [
+        39,
+        46
+      ],
+      "occupied_sha256": "00b6d78836d23a2f30a99235d2c211b3dcdc7bbc738c3085eed7634bc6aeb526",
+      "cell_size_m": 0.25,
+      "seed": 6106,
+      "reference_clearance_path_m": 19.3033008588991,
+      "reference_detour_ratio": 2.5737734478532133,
+      "conservative_reference_clearance_m": 0.32322330470336313
+    }
+  }
+}
