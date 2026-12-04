@@ -50,7 +50,13 @@ To generate new UPF-style samples, first run `bash dataset_functions/downloads/d
 
 ## Run the City and Indoor navigation experiments
 
-Watch UPath navigate both scenarios in Gazebo and RViz. [City (MP4)](media/city.mp4) · [Indoor (MP4)](media/indoor.mp4)
+![City scenario showing UPath navigation in Gazebo and the LiDAR map in RViz](media/city-preview.gif)
+
+[City · full-resolution MP4](media/city.mp4)
+
+![Indoor scenario showing UPath navigation in Gazebo and the LiDAR map in RViz](media/indoor-preview.gif)
+
+[Indoor · full-resolution MP4](media/indoor.mp4)
 
 Use Linux with Docker and an X11 session. Gazebo Harmonic and RViz run inside the ROS 2 Jazzy container with software rendering. The two selected UPF tasks are bundled, so this part can run independently of the full UPF archive.
 
